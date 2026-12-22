@@ -1,0 +1,39 @@
+DATA LICENSE
+
+Copyright (c) 2026 Manuel Chaves-Maza
+
+The data files listed below are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Files covered
+
+  synthco_data.json
+  analysis/audit_dataset.csv
+  analysis/consort_flow.csv
+  analysis/entities_unified.csv
+  analysis/evidence_urls.csv
+  analysis/registry_verdicts.csv
+  analysis/results.json
+  analysis/results_v2.json
+
+Scope
+
+The license covers the author's own compilation, coding and annotation of the
+data. It does not cover third-party content linked as evidence (press articles,
+corporate registry records, company websites, on-chain explorers and similar
+sources). That content remains subject to the terms of its respective owners.
+
+Attribution
+
+Please cite the article and the repository:
+
+  Chaves-Maza, M. (in press). Beyond the founder: An empirical taxonomy of
+  synthetic and agentic entrepreneurial entities. Journal of Entrepreneurship,
+  Management and Innovation.
+  Data: https://github.com/upocuantitativo/ethicagentaisintetic
+
+If you modify the data, indicate that changes were made.
+
+The source code in this repository is licensed separately under the MIT
+License (see LICENSE).
